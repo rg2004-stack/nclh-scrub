@@ -1,0 +1,60 @@
+{
+ "digest": "200fe8bef8c22363f9b3aa9d127976c191a1c1ca18e8b62c017e3782395d35fd",
+ "generated_at_utc": "2026-12-23T14:16:58+00:00",
+ "regions": [
+  "Caribbean",
+  "Southern Europe",
+  "Northern Europe",
+  "Bermuda",
+  "Alaska",
+  "Transatlantic"
+ ],
+ "scrape_date": "2026-12-23",
+ "sheets": {
+  "availability": {
+   "rows": 20,
+   "status": "ok"
+  },
+  "booking-curve": {
+   "rows": 29,
+   "status": "ok"
+  },
+  "cohort-index": {
+   "rows": 9147,
+   "status": "COLLECTION SCOPE CHANGED BETWEEN DATES"
+  },
+  "curve-by-hull": {
+   "rows": 31,
+   "status": "ok"
+  },
+  "depletion": {
+   "rows": 16,
+   "status": "COLLECTION SCOPE CHANGED BETWEEN DATES"
+  },
+  "earnings-window": {
+   "rows": 36,
+   "status": "ok"
+  },
+  "inclusion-value": {
+   "rows": 0,
+   "status": "no rows"
+  },
+  "offer-boundary": {
+   "rows": 3,
+   "status": "COLLECTION SCOPE CHANGED BETWEEN DATES"
+  },
+  "peer-gap": {
+   "rows": 12,
+   "status": "ok"
+  },
+  "promo-diff": {
+   "rows": 6174,
+   "status": "COLLECTION SCOPE CHANGED BETWEEN DATES"
+  },
+  "promo-reference": {
+   "rows": 42,
+   "status": "ok"
+  }
+ },
+ "tier": "daily-marker"
+}
